@@ -1,0 +1,15 @@
+{
+  "name": "Clock Quest",
+  "short_name": "Clock Quest",
+  "description": "Learn to read analog clocks with lessons and 10 quiz levels.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#e6f3f3",
+  "theme_color": "#0d7f82",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
